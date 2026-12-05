@@ -1,0 +1,15 @@
+{
+  "name": "biblioteca-camadas",
+  "version": "1.0.0",
+  "scripts": {
+    "seed": "ts-node prisma/seed.ts",
+    "consultar": "ts-node src/apresentacao/cli.ts consultar",
+    "emprestar": "ts-node src/apresentacao/cli.ts emprestar"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "prisma": "^6.19.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

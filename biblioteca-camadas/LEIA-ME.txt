@@ -1,0 +1,9 @@
+Biblioteca em camadas — exercício 06
+
+1. npm install
+2. npx prisma migrate dev --name init
+3. npm run seed
+4. npm run consultar 1
+
+O comando "consultar" já atravessa as três camadas.
+Falta você escrever o "emprestar", pelo mesmo caminho.
